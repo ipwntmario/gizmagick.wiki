@@ -6,6 +6,10 @@ Gizmagick is a browser-based music player for tabletop sessions. Play a complete
 
 This guide covers **v0.2.2**. Screenshots show the local v0.2.2 app. The hosted site may be on an earlier release; check Settings → About for the version on your device.
 
+![Desktop Gizmagick interface with the library, dynamic music controls, and track indicator](https://raw.githubusercontent.com/wiki/ipwntmario/gizmagick/images/desktop-overview.jpg)
+
+*A dynamic track in a Private Session. Screenshots use the example catalog; available tracks and their names can change.*
+
 ## Start here
 
 1. Open the app and close the welcome panel.
